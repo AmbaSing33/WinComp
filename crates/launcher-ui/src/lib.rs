@@ -35,7 +35,7 @@ impl eframe::App for WinCompApp {
         ui: &mut egui::Ui,
         _frame: &mut eframe::Frame,
     ) {
-        egui::CentralPanel::default().show(ui.ctx(), |ui| {
+        egui::CentralPanel::default().show(ui, |ui| {
             ui.heading("WinComp");
             ui.label("Windows Compatibility Launcher");
 

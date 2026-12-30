@@ -10,7 +10,7 @@ on:
 jobs:
   build:
     name: Build Android ARM64 APK
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-lastest
 
     steps:
       - name: Checkout
